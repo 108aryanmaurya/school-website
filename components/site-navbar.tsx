@@ -8,6 +8,7 @@ import { createPortal } from "react-dom";
 
 const NAV_ITEMS: Array<{ href: string; label: string }> = [
   { href: "/", label: "Home" },
+  { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact" },
 ];
 
