@@ -21,7 +21,7 @@ const contactCards = [
   },
 ];
 
-export default function AboutPage() {
+export default function ContactPage() {
   return (
     <div className="bg-[#f7f7f7]">
       <main className="mx-auto w-full max-w-7xl">
